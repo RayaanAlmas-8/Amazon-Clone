@@ -1,0 +1,11 @@
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+http.postbuffer=524288000
+http.lowspeedlimit=1000
+http.lowspeedtime=2
+user.name=Rayaan Almas
+user.email=rayaanalmas8@gmail.com
+credential.helperselector.selected=manager
+core.editor="C:\Users\PMLS\AppData\Local\Programs\Microsoft VS Code\bin\code" --wait
